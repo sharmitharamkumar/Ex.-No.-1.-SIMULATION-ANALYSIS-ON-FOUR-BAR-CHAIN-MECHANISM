@@ -56,8 +56,8 @@
 
 ![image](https://github.com/user-attachments/assets/67ba7e0b-86d8-469c-be7f-6871bcf2f5e2)
 
-### Name: DHINESHKUMAR E
-### Register Number: 212224220026
+### Name: SHARMITHA R
+### Register Number: 26004703
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
